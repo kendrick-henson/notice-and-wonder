@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "earth",
+    "title": "Earth",
+    "subtitle": "Landscapes & atmosphere",
+    "description": "An exploration of the natural world through color, light and shadow.",
+    "featured": true,
+    "status": "draft",
+    "cover": null,
+    "images": [],
+    "placeholderBriefs": [
+      "Expansive landscape with atmospheric light",
+      "Water, woodland or mountain study",
+      "Natural texture and shadow",
+      "Quiet closing landscape"
+    ]
+  },
+  {
+    "slug": "urban",
+    "title": "Urban",
+    "subtitle": "Architecture & perspective",
+    "description": "Finding visual interest in the geometry, contrasts and perspectives of the spaces we build.",
+    "featured": true,
+    "status": "draft",
+    "cover": null,
+    "images": [],
+    "placeholderBriefs": [
+      "Immersive cityscape",
+      "Vertical architectural study",
+      "Contrasting structures and lines",
+      "City at dusk"
+    ]
+  },
+  {
+    "slug": "moments",
+    "title": "Moments",
+    "subtitle": "Culture & human experience",
+    "description": "Observations of culture, celebration and shared experiences.",
+    "featured": true,
+    "status": "draft",
+    "cover": null,
+    "images": [],
+    "placeholderBriefs": [
+      "Wide cultural celebration",
+      "Human detail or gesture",
+      "Color and movement",
+      "Quiet moment after the celebration"
+    ]
+  },
+  {
+    "slug": "closer-looks",
+    "title": "Closer Looks",
+    "subtitle": "Details & discoveries",
+    "description": "A study of extraordinary details hidden in plain sight.",
+    "featured": true,
+    "status": "draft",
+    "cover": null,
+    "images": [],
+    "placeholderBriefs": [
+      "Natural history or intimate detail",
+      "Vertical specimen study",
+      "Texture or small natural form",
+      "Final observation"
+    ]
+  }
+]
