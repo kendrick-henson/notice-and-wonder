@@ -25,3 +25,6 @@
 
 /* Shared green typography for all collection overlays. */
 .collection-overlay h3{color:var(--accent)}.collection-overlay p{color:var(--ink)}
+
+/* Accessibility: reliable focus, readable overlay text and comfortable touch targets. */
+.skip:focus{z-index:100;outline:2px solid var(--accent)}.collection:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.collection-overlay{background:rgba(10,10,10,.78)}@media(hover:none),(pointer:coarse){.collection-overlay{background:linear-gradient(transparent 0%,rgba(10,10,10,.86) 48%,rgba(10,10,10,.94) 100%)}}@media(max-width:680px){nav a,.footer a{display:inline-flex;align-items:center;min-height:44px}.hero-credit{font-size:clamp(.65rem,1.8vw,.75rem)}}
