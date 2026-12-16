@@ -5,6 +5,7 @@ import json
 import re
 from pathlib import Path
 from html import escape
+from responsive_images import attributes
 
 ROOT = Path(__file__).resolve().parents[1]
 SLUGS = ("earth", "urban", "moments", "closer-looks")
@@ -16,11 +17,13 @@ def figure(record, style, first=False):
     path = escape(record["path"], quote=True)
     alt = escape(record.get("alt") or f'{record["collection"]} photograph {record["reference"]} — description pending', quote=True)
     loading = 'loading="eager" fetchpriority="high"' if first else 'loading="lazy"'
+    sizes = {"opening-photo": "100vw", "closing-photo": "100vw", "solo-photo": "(max-width: 680px) 90vw, (max-width: 1447px) 76vw, 1100px"}.get(style, "(max-width: 680px) 90vw, (max-width: 1600px) 45vw, 720px")
+    attrs = attributes("../../" + record["path"], record["width"], sizes, ROOT / "collections" / record["collection"] / "index.html")
     caption = record.get("caption")
     cap = f"<figcaption>{escape(caption)}</figcaption>" if caption else ""
     return (f'<figure class="{style}"><img class="photo" src="../../{path}" '
             f'width="{record["width"]}" height="{record["height"]}" alt="{alt}" '
-            f'{loading} decoding="async">{cap}</figure>')
+            f'{loading} decoding="async"{attrs}>{cap}</figure>')
 
 def build():
     records = load("photography/uploads/manifest.json")
