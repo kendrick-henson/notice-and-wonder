@@ -34,3 +34,6 @@
 
 /* Minimal footer: wordmark and accessible social/contact icons. */
 .footer{justify-content:space-between;align-items:center}.footer-socials{display:flex;align-items:center;gap:.65rem;margin-left:auto}.footer .footer-icon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:44px;color:var(--accent);text-decoration:none;transition:color .15s ease}.footer .footer-icon:hover,.footer .footer-icon:focus-visible{color:var(--ink)}.footer-icon svg{display:block;flex-shrink:0}@media(prefers-reduced-motion:reduce){.footer .footer-icon{transition:none}}
+
+/* Archive title uses the established muted green accent. */
+.archive-title{color:var(--accent)}
