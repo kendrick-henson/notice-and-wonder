@@ -1,6 +1,6 @@
 {
   "base_url": "https://kendrick-henson.github.io/notice-and-wonder/",
-  "indexing": false,
+  "indexing": true,
   "pages": [
     {
       "path": "index.html",
