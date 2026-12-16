@@ -37,3 +37,6 @@
 
 /* Archive title uses the established muted green accent. */
 .archive-title{color:var(--accent)}
+
+/* Smaller presentation for two photographs; preserve full original composition. */
+.photo-exhibition figure:has(img[src$="closer-looks-035.webp"]),.photo-exhibition figure:has(img[src$="earth-069.webp"]){width:min(65%,800px);margin-inline:auto!important}@media(max-width:680px){.photo-exhibition figure:has(img[src$="closer-looks-035.webp"]),.photo-exhibition figure:has(img[src$="earth-069.webp"]){width:85%}}

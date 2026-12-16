@@ -18,6 +18,8 @@ def figure(record, style, first=False):
     alt = escape(record.get("alt") or f'{record["collection"]} photograph {record["reference"]} — description pending', quote=True)
     loading = 'loading="eager" fetchpriority="high"' if first else 'loading="lazy"'
     sizes = {"opening-photo": "100vw", "closing-photo": "100vw", "solo-photo": "(max-width: 680px) 90vw, (max-width: 1447px) 76vw, 1100px"}.get(style, "(max-width: 680px) 90vw, (max-width: 1600px) 45vw, 720px")
+    if record["reference"] in ("035", "069"):
+        sizes = "(max-width: 680px) 85vw, (max-width: 1231px) 65vw, 800px"
     attrs = attributes("../../" + record["path"], record["width"], sizes, ROOT / "collections" / record["collection"] / "index.html")
     caption = record.get("caption")
     cap = f"<figcaption>{escape(caption)}</figcaption>" if caption else ""
