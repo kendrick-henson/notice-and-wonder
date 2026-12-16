@@ -1,20 +1,5 @@
 [
   {
-    "reference": "111",
-    "original_filename": "IMG_9756.jpg",
-    "collection": "about",
-    "sequence": 1,
-    "role": "About portrait",
-    "path": "photography/uploads/about/about-111.webp",
-    "width": 1365,
-    "height": 2048,
-    "title": null,
-    "alt": "Reflection portrait of Kendrick",
-    "caption": null,
-    "date": null,
-    "location": null
-  },
-  {
     "reference": "008",
     "original_filename": "IMG_0470.jpg",
     "collection": "closer-looks",
@@ -939,10 +924,14 @@
     "width": 2048,
     "height": 1365,
     "title": null,
-    "alt": null,
+    "alt": "Kendrick holding his camera, reflected in a circular obsidian mirror",
     "caption": null,
     "date": null,
-    "location": null
+    "location": null,
+    "additional_roles": [
+      "About portrait",
+      "Homepage portrait"
+    ]
   },
   {
     "reference": "040",
