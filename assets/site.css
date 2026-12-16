@@ -4,3 +4,6 @@
 
 /* Keep link labels clear and separate on narrow screens. */
 .section-head{column-gap:1.5rem;row-gap:.5rem}.section-head h2{margin-bottom:0}.section-head>a{white-space:nowrap}.collection h3{display:block}@media(max-width:680px){.section-head{align-items:flex-start;flex-direction:column;gap:.6rem}.section-head>a{padding-block:.25rem}}
+
+/* About: the two classroom prompts are the editorial focal point. */
+.about-philosophy .guiding-questions{margin-block:clamp(2rem,5vw,4rem);padding-block:clamp(1.5rem,3vw,2.5rem);border-block:1px solid var(--line)}.guiding-questions p{font:italic clamp(1.8rem,4vw,3.5rem)/1.25 Georgia,serif;color:var(--ink);margin:0 0 .35em;max-width:none}.guiding-questions p:last-child{margin-bottom:0}.about-philosophy>a{display:inline-block;margin-top:1rem}
