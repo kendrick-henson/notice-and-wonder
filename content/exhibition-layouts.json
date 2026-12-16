@@ -381,15 +381,9 @@
       ]
     },
     {
-      "style": "solo-photo",
-      "references": [
-        "035"
-      ]
-    },
-    {
       "style": "closing-photo",
       "references": [
-        "005"
+        "035"
       ]
     }
   ]

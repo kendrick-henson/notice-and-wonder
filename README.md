@@ -1,6 +1,6 @@
 # Notice & Wonder
 
-Independent photography project by Kendrick Henson. Phase 1: eight core pages, four curated exhibitions, 91 exhibition photographs. Static HTML and CSS hosted on GitHub Pages; no runtime frameworks or external build dependencies.
+Independent photography project by Kendrick Henson. Phase 1: eight core pages, four curated exhibitions, 90 exhibition photographs. Static HTML and CSS hosted on GitHub Pages; no runtime frameworks or external build dependencies.
 
 ## Adding photographs
 1. Upload web-sized sRGB exports to photography/inbox/ with original filenames. This repository is public; remove sensitive metadata and keep original masters elsewhere.
@@ -14,7 +14,7 @@ The generator is opt-in, not a scheduled job or automatic publish action. It upd
 ## Preview and launch
 Serve the repository root with `python3 -m http.server 8000`. Review desktop, mobile, keyboard focus, navigation, image quality and performance before publishing. Draft pages retain noindex until launch approval. Keep Phase 2 and Phase 3 features out of the current navigation.
 
-Current audit: all 91 exhibition photographs have descriptive alternative text, dimensions validated, responsive derivatives generated and browser checks passed at 1440, 390 and 320 pixels. Manual visual and accessibility review remains pending. Do not delete unreferenced photos without review.
+Current audit: all 90 exhibition photographs have descriptive alternative text, dimensions validated, responsive derivatives generated and browser checks passed at 1440, 390 and 320 pixels. Manual visual and accessibility review remains pending. Do not delete unreferenced photos without review.
 
 ## Responsive photography
 The preparation workflow generates 640, 960 and 1440 pixel wide derivatives when smaller than the approved source, with no upscaling or cropping. It preserves the existing source files and embedded ICC profiles, uses WebP quality 90 and adds srcset/sizes attributes. It writes a candidate branch for review, not directly to the live site. Local equivalent: install Pillow==11.3.0, run python scripts/responsive_images.py, then python scripts/build_exhibitions.py and python scripts/build_exhibitions.py --check. Review and merge the candidate branch only after validation. Future approved uploads require regenerating derivatives before publication.
