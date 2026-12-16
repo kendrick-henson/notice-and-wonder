@@ -1,0 +1,396 @@
+{
+  "earth": [
+    {
+      "style": "opening-photo",
+      "references": [
+        "053"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "052",
+        "057"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "047"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "049",
+        "048"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "051",
+        "050"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "059"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "060",
+        "061"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "062",
+        "065"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "064"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "004",
+        "003"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "110",
+        "045"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "027"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "024",
+        "032"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "031",
+        "033"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "083"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "086",
+        "072"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "073",
+        "017"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "069"
+      ]
+    },
+    {
+      "style": "closing-photo",
+      "references": [
+        "046"
+      ]
+    }
+  ],
+  "urban": [
+    {
+      "style": "opening-photo",
+      "references": [
+        "094"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "076"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "075",
+        "012"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "023",
+        "107"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "038"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "036",
+        "030"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "028",
+        "037"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "025"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "042",
+        "001"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "002",
+        "034"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "043"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "039",
+        "087"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "088",
+        "090"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "089"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "098",
+        "099"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "097",
+        "103"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "066"
+      ]
+    },
+    {
+      "style": "closing-photo",
+      "references": [
+        "101"
+      ]
+    }
+  ],
+  "moments": [
+    {
+      "style": "opening-photo",
+      "references": [
+        "106"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "105",
+        "077"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "078"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "079",
+        "020"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "022",
+        "006"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "015"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "014",
+        "013"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "021",
+        "009"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "041"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "016",
+        "007"
+      ]
+    },
+    {
+      "style": "closing-photo",
+      "references": [
+        "040"
+      ]
+    }
+  ],
+  "closer-looks": [
+    {
+      "style": "opening-photo",
+      "references": [
+        "008"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "010",
+        "063"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "019"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "074",
+        "011"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "026",
+        "085"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "068"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "067",
+        "082"
+      ]
+    },
+    {
+      "style": "pair",
+      "references": [
+        "081",
+        "080"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "058"
+      ]
+    },
+    {
+      "style": "solo-photo",
+      "references": [
+        "035"
+      ]
+    },
+    {
+      "style": "closing-photo",
+      "references": [
+        "005"
+      ]
+    }
+  ]
+}
