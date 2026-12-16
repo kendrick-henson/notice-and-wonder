@@ -1,0 +1,78 @@
+{
+  "base_url": "https://kendrick-henson.github.io/the-art-of-noticing/",
+  "indexing": false,
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Photography by Kendrick Henson | Notice & Wonder",
+      "description": "Explore Notice & Wonder, an independent photography portfolio by Kendrick Henson featuring landscapes, architecture, cultural experiences and the details of the natural world.",
+      "image": "photography/uploads/earth/earth-053.webp",
+      "image_alt": "Mountain range lit by warm reddish light with a barn in the foreground",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "about/index.html",
+      "title": "About Kendrick Henson | Notice & Wonder",
+      "description": "Meet Kendrick Henson, a photographer based in Baton Rouge, Louisiana, exploring place, perspective and curiosity through photography.",
+      "image": "photography/uploads/moments/moments-007.webp",
+      "image_alt": "Kendrick holding his camera, reflected in a circular obsidian mirror",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "contact/index.html",
+      "title": "Contact Kendrick Henson | Notice & Wonder",
+      "description": "Get in touch with Kendrick Henson for questions about photography, creative collaborations or Notice & Wonder.",
+      "image": "photography/uploads/earth/earth-053.webp",
+      "image_alt": "Mountain range lit by warm reddish light with a barn in the foreground",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "collections/index.html",
+      "title": "Photography Collections | Notice & Wonder",
+      "description": "Explore four curated photography exhibitions by Kendrick Henson: Earth, Urban, Moments and Closer Looks.",
+      "image": "photography/uploads/earth/earth-004.webp",
+      "image_alt": "Hot air balloons floating above a hazy mountain landscape",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "collections/earth/index.html",
+      "title": "Earth — Landscape Photography | Notice & Wonder",
+      "description": "Explore natural landscapes through color, light and shadow in Earth, a curated photography exhibition by Kendrick Henson.",
+      "image": "photography/uploads/earth/earth-004.webp",
+      "image_alt": "Hot air balloons floating above a hazy mountain landscape",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "collections/urban/index.html",
+      "title": "Urban — Architecture and City Photography | Notice & Wonder",
+      "description": "Explore the geometry, patterns and contrasts of the built environment in Urban, a photography exhibition by Kendrick Henson.",
+      "image": "photography/uploads/urban/urban-094.webp",
+      "image_alt": "Symmetrical railway station interior framed by architecture",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "collections/moments/index.html",
+      "title": "Moments — Culture and People Photography | Notice & Wonder",
+      "description": "Discover culture, celebrations and shared human experiences in Moments, a photography exhibition by Kendrick Henson.",
+      "image": "photography/uploads/moments/moments-079.webp",
+      "image_alt": "Mardi Gras participant in an elaborate red and white feathered costume beside a musical mural",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "path": "collections/closer-looks/index.html",
+      "title": "Closer Looks — Wildlife and Natural History Photography | Notice & Wonder",
+      "description": "Look closely at wildlife, natural history and overlooked details in Closer Looks, a photography exhibition by Kendrick Henson.",
+      "image": "photography/uploads/closer-looks/closer-looks-011.webp",
+      "image_alt": "Blue butterfly resting among broad green leaves",
+      "width": 2048,
+      "height": 1365
+    }
+  ]
+}
