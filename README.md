@@ -1,4 +1,4 @@
-# Notice & Wonder
+# Kendrick Henson Photos
 
 Independent photography project by Kendrick Henson. Phase 1: eight core pages, four curated exhibitions, 90 exhibition photographs. Static HTML and CSS hosted on GitHub Pages; no runtime frameworks or external build dependencies.
 
